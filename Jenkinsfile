@@ -20,6 +20,7 @@ pipeline{
         stage("Build"){
             steps{
                 script{
+                    echo "Building"
                     docker_build("notes-app","latest")
                 }
             }
